@@ -65,6 +65,8 @@ The robot returns to forward movement after completing a turn or moving backward
 6. If both sides are blocked, it moves backward for 1 second.
 7. After the avoidance movement, the robot resumes forward movement.
 
+<img width="651" height="513" alt="Screenshot from 2026-11-28 22-42-48" src="https://github.com/user-attachments/assets/1bac2650-f986-4a81-a008-aa48b0288c4a" />
+
 ---
 
 ## Serial Monitor
