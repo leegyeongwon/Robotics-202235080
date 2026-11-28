@@ -27,7 +27,8 @@ class SimpleYawObstacleAvoider(Node):
         self.rotation_angle = math.pi / 6
 
     def odom_callback(self, msg: Odometry):
-        quat = [msg.pose.pose.orientation.x, msg.pose.pose.orientation.y, msg.pose.pose.orientation.z, msg.pose.pose.orientation.w]
+        q = msg.pose.pose.orientation
+        quat = [q.x, q.y, q.z, q.w]
         _, _, self.current_yaw = euler_from_quaternion(quat)
 
     def scan_callback(self, scan: LaserScan):
@@ -45,9 +46,9 @@ class SimpleYawObstacleAvoider(Node):
         if self.state == "TURN":
             angle_diff = self.normalize_angle(self.target_yaw - self.current_yaw)
 
-            if abs(self.target_yaw) > self.current_yaw + (self.current_yaw * self.yaw_tolerance):
+            if abs(angle_diff) > self.yaw_tolerance:
                 ts.twist.linear.x = 0.0
-                ts.twist.angular.z = self.angular_speed if self.target_yaw > self.current_yaw else self.target_yaw * -1
+                ts.twist.angular.z = self.angular_speed if angle_diff > 0 else -self.angular_speed
             else:
                 self.state = "MOVE"
 
