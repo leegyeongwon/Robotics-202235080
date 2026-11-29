@@ -1,5 +1,3 @@
-// 현재까지 구현한 것: 앞으로 간다 -> 만약 5cm앞에 장애물 있으면 0.5초동안 멈춤 -> 뒤로 1초 -> 다시 앞으로
-
 // Motors pin
 #define FR_IN1 26
 #define FR_IN2 25
@@ -181,7 +179,7 @@ void checkLidar() {
 
         // 360도에서 0도로 넘어오면 한 바퀴 완료로 보고 전체 거리값 출력
         if (previousAngle > 300.0 && angle < 60.0) {
-            printAllDistances();
+            printFourDistances();
         }
 
         // float 각도를 가장 가까운 정수 각도로 반올림
@@ -243,7 +241,7 @@ void loop() {
     switch (currentState) {
         case STATE_GO_FRONT:
             goFront();
-            if (isObstacleDetected(135, 225)) {
+            if (isObstacleDetected(130, 230)) {
                 Serial.println("장애물 감지: 정지");
                 stopMotor();
                 resetDistances();
@@ -255,16 +253,20 @@ void loop() {
             stopMotor();
             delay(50);
 
-            if (!isObstacleDetected(225, 359)) {
+            goBack();
+            delay(1000);   // 1000ms 동안 후진한 뒤 다시 전진
+
+            if(!isObstacleDetected(225, 359) and !isObstacleDetected(45, 135)) {
+                Serial.println("좌우 장애물 있음 후진");
+                currentState = STATE_GO_BACK;
+            }
+            else if (!isObstacleDetected(225, 359)) {
                 Serial.println("오른쪽 장애물 없음 우회전");
                 currentState = STATE_GO_RIGHT;
             } else if (!isObstacleDetected(45, 135)) {
                 Serial.println("왼쪽 장애물 없음 좌회전");
                 currentState = STATE_GO_LEFT;
-            } else {
-                Serial.println("좌우 장애물 있음 후진");
-                currentState = STATE_GO_BACK;
-            }
+                
             break;
 
         case STATE_GO_BACK:
