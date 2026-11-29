@@ -66,7 +66,7 @@ The robot returns to forward movement after completing a turn or moving backward
 6. If both sides are blocked, it moves backward for 1 second.
 7. After the avoidance movement, the robot resumes forward movement.
 
-<img width="651" height="513" alt="Screenshot from 2026-11-28 22-42-48" src="https://github.com/user-attachments/assets/1bac2650-f986-4a81-a008-aa48b0288c4a" />
+<img width="685" height="517" alt="스크린샷 2026-11-29 110830" src="https://github.com/user-attachments/assets/0419c8ec-6ca1-46e1-855b-16cff91cb1f0" />
 
 ---
 
@@ -74,7 +74,7 @@ The robot returns to forward movement after completing a turn or moving backward
 
 Set the Serial Monitor baud rate to `115200`.
 
-The Serial Monitor displays obstacle detection and movement state messages, such as:
+If you can use Serial Monitor, it displays obstacle detection and movement state messages, such as:
 
 * `장애물 감지: 정지`
 * `오른쪽 장애물 없음 우회전`
