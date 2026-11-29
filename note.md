@@ -146,5 +146,66 @@ ehdwjr/wjdwjr qusghks rhksfl: wjdwjr qusghks, ehdwjr qusghksdmf sksndj wjsthd
 Listner: whkvyrP wjdqh tnwlq, whkvy qusghks rPtks
 
 ## 3. SLAM, Simulation 
+Simultaneous Localization And Mapping
+Localization + Mapping
+
+In real world, Odometry is so noisy.
+so we need update location using Map what robot wrote
+also we need use map we need location
+
+--> lets do this simultaneously
+
+
+Input: Data of Sensors   
+- LIDAR
+- wheel encoder
+- IMU orientation
+- Camera image
+- GNSS
+- etc ...
+
+Output: Map(2D map, Point Cloud, Topology) and robot pose(x, y, z, w)
+
+Online SLAM: Real-time
+Offline SLAM: High quality map, log file read
+
+Async: When scan is come, process 
+Sync: Get buffer and process later. When optimization is processed or got so much buffer, it processed too. Not a real-time
+
+SLAM Localization: estimate robot's position (x, y, theta)
+Measurement-only Estimation
+- IMU
+- Wheel encoder (Has disadventage of Odometry) here -> [dlehdrjfl alc ghlwjs rkreh rhdtlr]
+- LIDAR Odometry: Scan to scan matching. Compare to current lasesr scan and map. ICP(Iterative Closest Point)
+
+Bayesian Estimation(Use past, expect future)
+- Kalman Filter: Previous State + Current Measurement = Current State
+  Cons: Can use on linear problem only. Expect only one position.
+
+Baysian Estimation: Deterministic vs Stochastic Method
+Deterministic: eocld rnwhdp cnldir
+Stochastic Method
+- Monte Carlo: dlsgud Qhqrl. 4qjswnd gksqjs QhqguTek. 25% -> dl dlsgudQhqrlsms 25%ghkrfbffh Qhqglsek dlrjtdms xmffls rkwjd rmsep 1cjsaksqjsdlaus djsmwjdeh aledmfaks gka. Monte Carlo: rmsid toavmfdmf aksgdl Qhqdktj rmstkfmf gkwk. toavmf tntwkrk wnddy
+
+initializaion step -> spread particle all around
+prediction step -> robot move, particle move too(have noise like wheel slipping)
+update step: Compare with LIDAR scan. Weights for each particle and normalization
+resampling: in next round, sampling n samples(wndqhrrksmd), gnqhfmf whqgurksek
+
+Cons: Probabilities are decresed -> Local minima
+
+For solve this, Increase number of samples cost will be increased
+After copy, add noise
+Use CDF: rnrksquffh tjsxor
+Adaptive Resampling: Resampling when ESS(Effective Sample Size) is low.
+rhkehgks particle wprj qkdwl
+
+MAP(Maximum a Posteriori)
+
+Eventually, use AMCL(Adaptive Monte Carlo Localization)
+
+If robot know its location perfectly, downsampling
+Not perfect, current smaple + new sample of all around a map
+
 
 ## 4. RTOS based high-low level peristalsis
