@@ -44,9 +44,9 @@ class Processor(Node):
         coordinates = []
         angle = scan.angle_min
         for distance in scan.ranges:
-            angle += scan.angle_increment
             if distance != math.inf:
-                coordinates.append((distance * math.cos(angle) , distance * math.sin(angle)))
+                coordinates.append((distance * math.cos(angle) - self.transformed_x, distance * math.sin(angle) - self.transformed_y))
+            angle += scan.angle_increment
 
 
 

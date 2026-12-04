@@ -21,9 +21,22 @@ class LidarMapper(Node):
         self.points = []
 
     def scan_callback(self, msg: LaserScan):
-        ...
+        angle = msg.angle_min
+        for distance in msg.ranges:
+            if math.isfinite(distance):
+                point = PointStamped()
+                point.header.frame_id = msg.header.frame_id
+                point.header.stamp = rclpy.time.Time().to_msg()
+                point.point.x = distance * math.cos(angle)
+                point.point.y = distance * math.sin(angle)
+
+                self.points.append(self.tf_buffer.transform(point, 'odom').point)
+            angle += msg.angle_increment
+
+        self.points = self.points[-2000:]
 
         self.publish_markers()
+
 
     def publish_markers(self):
         marker_array = MarkerArray()
