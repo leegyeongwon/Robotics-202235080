@@ -88,3 +88,20 @@ empty_world.world               turtlebot3_dqn_stage3.world
 turtlebot3_autorace_2020.world  turtlebot3_dqn_stage4.world
 turtlebot3_dqn_stage1.world     turtlebot3_house.world
 turtlebot3_dqn_stage2.world     turtlebot3_world.world
+
+/opt/ros/jazzy/share/turtlebot3_gazebo/launch$ ls
+empty_world.launch.py            spawn_turtlebot3.launch.py       turtlebot3_dqn_stage2.launch.py  turtlebot3_dqn_stage4.launch.py  turtlebot3_world.launch.py
+robot_state_publisher.launch.py  turtlebot3_dqn_stage1.launch.py  turtlebot3_dqn_stage3.launch.py  turtlebot3_house.launch.py
+
+
+
+
+
+edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /planner_server 
+active [3]
+edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /behavior_server 
+active [3]
+edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /controller_server 
+active [3]
+edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /bt_navigator
+active [3]
