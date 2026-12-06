@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = '7_sensor_fustion'
+package_name = '7_sensor_fusion'
 
 setup(
     name=package_name,

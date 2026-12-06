@@ -1,70 +1,39 @@
  1805  ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py 
- 1806  rviz2
  1807  ros2 run nav2_map_server map_saver_cli -f $HOME/robot_navigation/colcon_ws/map/ world_map
  1808  ros2 run nav2_map_server map_saver_cli -f $HOME/robot_navigation/colcon_ws/map/ world_map.yaml
  1809  ros2 run nav2_map_server map_saver_cli -f $HOME/robot_navigation/colcon_ws/map/world_map
- 1810  rviz2
- 1811  clear
- 1812  history
  1813  rviz2 -d ~/.rviz2/turtlebot_world_example.rviz 
- 1814  clear
- 1815  rviz2
  1816  cd /opt/ros/jazzy/share/slam_toolbox/
- 1817  ls
- 1818  cd config/
- 1819  ls
  1820  nano mapper_params_online_async.yaml 
  1821  sudo nano mapper_params_online_async.yaml 
  1822  ros2 launch slam_toolbox online_async_launch.py
- 1823  pkill -9 gz
- 1824  pkill -9 gz_sim
- 1825  pkill -9 ruby
  1826  ros2 launch slam_toolbox online_async_launch.py
  1827  ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py 
  1828  ros2 run nav2_map_server map_saver_cli -f $HOME/robot_navigation/colcon_ws/map/world_map
- 1829  pkill -9 gz
- 1830  pkill -9 gz_sim
- 1831  pkill -9 ruby
  1832  ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py 
  1833  ros2 run 4_transform simple_escape 
  1834  ros2 run 4_transform simple_escape 
- 1835  rviz2
  1836  cd /opt/ros/jazzy/share/slam_toolbox/config/
- 1837  ls
  1838  sudo nano mapper_params_online_async.yaml 
  1853  ros2 launch turtlebot3_gazebo turtlebot3_dqn_stage4.launch.py 
  1854  sudo cp /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf.backup
  1855  cd /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/
- 1856  ls
- 1857  cd ~/.rviz2
- 1858  ls
  1859  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
- 1860  clear
  1861  cd /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
  1862  cd /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/
- 1863  ls
  1864  sudo nano model.sdf
  1865  ros2 launch nav2_bringup bringup_launch.py map:$HOME/robot_navigation/colcon_ws/map/world_map.yaml use_sim_time:=true
  1866  history | grep nav2_bringup
  1867  ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/world_map.yaml use_sim_time:=true
- 1868  clear
  1869  ros2 launch slam_toolbox online_async_launch.py 
- 1870  rviz2
- 1871  clear
- 1872  rviz2
  1873  ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py 
  1880  ros2 launch 5_slam slam.launch.py 
  1881  ros2 launch 6_gazebo my_world.launch.py 
- 1882  cd /opt/ros/jazzy/share/turtlebot3_gazebo/worlds/ls
- 1883  cd /opt/ros/jazzy/share/turtlebot3_gazebo/worlds/
  1891  nano turtlebot3_world.launch.py 
  1892  nano spawn_turtlebot3.launch.py 
  1893  nano turtlebot3_world.launch.py 
- 1894  ls
  1895  ros2 launch 6_gazebo my_world.launch.py 
- 1896  clear
  1897  ros2 launch 6_gazebo my_world.launch.py 
- 1898  clear
  1899  ros2 launch 6_gazebo my_world.launch.py 
  1900  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/model.sdf
  1901  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
@@ -73,62 +42,49 @@
  1904  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
  1910  ros2 topic list | grep map
  1911  ros2 launch 7_sensor_fustion sensor_fusion_slam.launch.py 
- 1912  clear
- 1913  rviz2
  1914  sudo cp /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml.backup
-1915  ros2 launch 6_gazebo my_world.launch.py 
+ 1915  ros2 launch 6_gazebo my_world.launch.py 
  1916  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_world/model.sdf
  1917  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
  1918  sudo cp /opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml /opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml.backup
  1919  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml
  1920  sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
- 1921  pkill -9 gz
- 1922  pkill -9 gz_sim
- 1923  pkill -9 gz
- 1924  pkill -9 gz_sim
- 1925  pkill -9 ruby
  1926  ros2 topic list | grep map
  1927  ros2 launch 7_sensor_fustion sensor_fusion_slam.launch.py 
- 1928  clear
- 1929  rviz2
  1930  sudo cp /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml.backup
  1931  sudo nano V
  1932  sudo nano /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml
  1933  sudo nano /opt/ros/jazzy/share/slam_toolbox/config/mapper_params_online_async.yaml.backup 
- 1934  clear
  1935  ros2 launch 7_sensor_fustion sensor_fusion_slam.launch.py 
  1941  ros2 launch 7_sensor_fustion sensor_fusion_slam.launch.py 
  1955  ros2 pkg create 5_slam --build-type ament_python --dependencies rclpy std_msgs geometry_msgs sensor_msgs nav_msgs
- 1956  cd ..
- 1957  colcon build
- 1958  source install/setup.bash
- 1959  colcon build
- 1960  source install/setup.bash
- 1961  colcon build
  1962  ros2 launch 5_slam slam.launch.py 
  1963  ros2 pkg create 6_gazebo --build-type ament_python --dependencies rclpy std_msgs geometry_msgs sensor_msgs nav_msgs
  1969  ros2 pkg create 6_gazebo --build-type ament_python --dependencies rclpy std_msgs geometry_msgs sensor_msgs nav_msgs
  1970  sudo cp /opt/ros/jazzy/share/turtlebot3_gazebo/launch/turtlebot3_world.launch.py ~/robot_navigation/colcon_ws/src/6_gazebo/launch/
- 1973  colcon build
- 1974  source install/setup.bash
- 1975  colcon build
- 1976  source install/setup.bash
- 1977  ls
- 1978  cd src
  1979  ros2 pkg create 7_sensor_fustion --build-type ament_python --dependencies rclpy std_msgs geometry_msgs sensor_msgs nav_msgs
- 1980  clear
- 1981  ls
- 1982  cd 7_sensor_fustion/
- 1983  ls
- 1984  cd ..
  1985  sudo cp /opt/ros/jazzy/share/robot_localization/params/
- 1986  LS
  1987  sudo cp /opt/ros/jazzy/share/robot_localization/params/ekf.yaml 7_sensor_fustion/config/
- 1992  colcon build
- 1993  source install/setup.bash
- 1994  cd src/
  1995  ros2 pkg create 7_sensor_fusion --build-type ament_python --dependencies rclpy std_msgs geometry_msgs sensor_msgs nav_msgs
- 1996  cd ..
- 1997  colcon build
  1998  sudo mv /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf.backup /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
  1999  sudo mv /opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml.backup /opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml
+
+
+
+/opt/ros/jazzy/share/turtlebot3_gazebo$ ls
+cmake        local_setup.bash  local_setup.zsh  package.xml  urdf
+environment  local_setup.dsv   models           params       worlds
+launch       local_setup.sh    package.dsv      rviz
+
+/opt/ros/jazzy/share/turtlebot3_gazebo/params$ ls
+turtlebot3_burger_bridge.yaml      turtlebot3_waffle_bridge.yaml
+turtlebot3_burger_cam_bridge.yaml  turtlebot3_waffle_pi_bridge.yaml
+
+/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger$ ls
+model-1_4.sdf  model.config  model.sdf
+
+/opt/ros/jazzy/share/turtlebot3_gazebo/worlds$ ls
+empty_world.world               turtlebot3_dqn_stage3.world
+turtlebot3_autorace_2020.world  turtlebot3_dqn_stage4.world
+turtlebot3_dqn_stage1.world     turtlebot3_house.world
+turtlebot3_dqn_stage2.world     turtlebot3_world.world
