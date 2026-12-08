@@ -54,9 +54,6 @@
 
 ## Description
 ### `5_slam`
-#### random_motion.py  
-Publishes TwistStamped velocity commands to /cmd_vel at 5 Hz with a constant linear.x (0.3) and random angular.z (-2.5 to 1.8).  
-
 #### slam.launch.py
 A launch file for running a Turtlebot Burger environment in which the robot moves around in random directions.  
 - Robot's name: burger  
@@ -66,6 +63,9 @@ How does it work:
 - Execute a launch file `online_async_launch.py` from package `slam_toolbox`
 - Execute Rviz2 and load the configuration from `~/.rviz2/turtlebot_world_example.rviz`
 - Execute `ros2 run 4_transform simple_escape.py`
+
+#### random_motion.py  
+Publishes TwistStamped velocity commands to /cmd_vel at 5 Hz with a constant linear.x (0.3) and random angular.z (-2.5 to 1.8).  
 
 ---
 
@@ -85,15 +85,6 @@ A custom world include some Obstacles and walls
 ---
 
 ### `7_sensor_fusion`
-#### ekf.yaml
-Copied a file from ros2 package and edited it. 
-Location of original file: /opt/ros/jazzy/share/robot_localization/params/ekf.yaml  
-This configuration runs a 2D Extended Kalman Filter (robot_localization) at 30 Hz to fuse wheel odometry and IMU data for planar localization.  
-Wheel Odometry (/odom): Uses X/Y position and X/Y linear velocity; ignores Z, orientation, angular velocity, and linear acceleration.  
-IMU (/imu): Uses yaw angular rate (Z) and forward linear acceleration (X) with gravity removal enabled.  
-
-
-
 #### sensor_fusion_slam.launch.py
 A launch file that executes an example environment where data from multiple sensors is received, combined and processed using an EKF (Extended Kalman Filter), and then output as a more reliable result.
 - Robot's name: burger  
@@ -106,13 +97,22 @@ How does it work:
 - Execute Rviz2 and load the configuration from `~/.rviz2/turtlebot_world_example.rviz`
 - Execute `ros2 run 4_transform simple_escape.py`
 
+#### ekf.yaml
+Copied a file from ros2 package and edited it. 
+Location of original file: /opt/ros/jazzy/share/robot_localization/params/ekf.yaml  
+This configuration runs a 2D Extended Kalman Filter (robot_localization) at 30 Hz to fuse wheel odometry and IMU data for planar localization.  
+Wheel Odometry (/odom): Uses X/Y position and X/Y linear velocity; ignores Z, orientation, angular velocity, and linear acceleration.  
+IMU (/imu): Uses yaw angular rate (Z) and forward linear acceleration (X) with gravity removal enabled.  
+
 ---
 
 ### `8_custom_config`
+An example structure for managing multiple launch files and configuration files within a single package  
 
 #### launch/custom_slam.launch.py
 General execution structure of each file:  
 
+```text
 custom_slam.launch.py
     ├ my_world_edit.launch.py
     │           ├ custom_world.world                # (from `6_gazebo`)
@@ -123,6 +123,7 @@ custom_slam.launch.py
     ├ online_async_custom.launch.py                 
     ├ rviz2
     └ ros2 run 4_transform simple_escape.py
+```
 
 <br>  
 
@@ -142,19 +143,22 @@ Edit settings:
 minimum_time_interval: 0.1     # 0.5 -> 0.1  
 minimum_travel_distance: 0.05  # 0.5 -> 0.05  
 minimum_travel_heading: 0.05   # 0.5 -> 0.05  
-
+  
+resolution: 0.05
 <br>
   
 #### config/turtlebot3_burger_bridge.yaml
 Original file: /opt/ros/jazzy/share/turtlebot3_gazebo/params/turtlebot3_burger_bridge.yaml
   
 Comment out the settings below:  
-gz topic published by DiffDrive plugin  
-ros_topic_name: "tf"  
-gz_topic_name: "tf"  
-ros_type_name: "tf2_msgs/msg/TFMessage"  
-gz_type_name: "gz.msgs.Pose_V"  
-direction: GZ_TO_ROS  
+```python
+# gz topic published by DiffDrive plugin  
+# ros_topic_name: "tf"  
+# gz_topic_name: "tf"  
+# ros_type_name: "tf2_msgs/msg/TFMessage"  
+# gz_type_name: "gz.msgs.Pose_V"  
+# direction: GZ_TO_ROS  
+```
 
 <br>
 
