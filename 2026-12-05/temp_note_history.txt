@@ -97,11 +97,105 @@ robot_state_publisher.launch.py  turtlebot3_dqn_stage1.launch.py  turtlebot3_dqn
 
 
 
-edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /planner_server 
+$ ros2 lifecycle get /planner_server 
 active [3]
-edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /behavior_server 
+$ ros2 lifecycle get /behavior_server 
 active [3]
-edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /controller_server 
+$ ros2 lifecycle get /controller_server 
 active [3]
-edu47@edu47-Katana-17-B13VFK:~$ ros2 lifecycle get /bt_navigator
+$ ros2 lifecycle get /bt_navigator
 active [3]
+
+
+
+
+
+
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+rviz2
+ros2 launch slam_toolbox online_async_launch.py
+ros2 run nav2_map_server map_saver_cli -f $HOME/robot_navigation/colcon_ws/map/world_map
+
+
+cd /opt/ros/jazzy/share/slam_toolbox/config
+sudo nano ...
+
+ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/world_map.yaml use_sim_time:=true
+ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/custom_world.yaml use_sim_time:=true autostart:=true
+
+sudo cp /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf.backup
+sudo nano /opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf
+
+sudo cp /opt/ros/jazzy/share/robot_localization/params/ekf.yaml 7_sensor_fusion/config/
+
+
+-- Navigationn example --
+ros2 launch 9_navigation my_nav_world.launch.py
+ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/custom_world.yaml use_sim_time:=true autostart:=true
+
+
+10_costmap
+cp /opt/ros/jazzy/share/nav2_bringup/launch/bringup_launch.py launch/
+cp /opt/ros/jazzy/share/nav2_bringup/params/nav2_params.yaml config/
+
+-- Costmap example --
+ros2 launch 9_navigation my_nav_world.launch.py
+ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/custom_world.yaml use_sim_time:=true autostart:=true
+ros2 launch 10_costmap nav_bringup_costmap.launch.py
+
+***File structure*** 
+make readme analysis file structure.
+what file connected with other files ...
+
+
+Add here dijkstra, a* algorithm
+
+
+
+
+
+
+
+
+
+
+
+맵 저장 경로
+$HOME/robot_navigation/colcon_ws/map/world_map (.pgm, .yaml 생성)
+Gazebo / TurtleBot3 모델 & 브리지 설정 (/opt/ros/jazzy/share/turtlebot3_gazebo/)
+월드 모델: models/turtlebot3_world/model.sdf
+로봇 모델: models/turtlebot3_burger/model.sdf
+토픽 브리지 설정: params/turtlebot3_burger_bridge.yaml
+런치 파일 복사: launch/turtlebot3_world.launch.py → ~/robot_navigation/colcon_ws/src/6_gazebo/launch/
+SLAM 설정 (/opt/ros/jazzy/share/slam_toolbox/config/)
+mapper_params_online_async.yaml
+EKF 센서 융합 설정 (/opt/ros/jazzy/share/robot_localization/params/)
+ekf.yaml → 7_sensor_fustion/config/ (패키지명 오타 주의: 7_sensor_fustion vs 7_sensor_fusion)
+
+2. 생성한 커스텀 ROS 2 패키지 (ament_python)
+5_slam (rclpy, std_msgs, geometry_msgs, sensor_msgs, nav_msgs)
+6_gazebo (rclpy, std_msgs, geometry_msgs, sensor_msgs, nav_msgs)
+7_sensor_fustion / 7_sensor_fusion (rclpy, std_msgs, geometry_msgs, sensor_msgs, nav_msgs)
+
+3. 주요 테스트 및 실행 명령
+Gazebo 월드 & 로봇 실행
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+ros2 launch turtlebot3_gazebo turtlebot3_dqn_stage4.launch.py
+ros2 launch 6_gazebo my_world.launch.py
+
+맵 생성 및 RViz 확인
+ros2 run nav2_map_server map_saver_cli -f $HOME/robot_navigation/colcon_ws/map/world_map
+rviz2 -d ~/.rviz2/turtlebot_world_example.rviz
+
+SLAM & 센서 융합 테스트
+ros2 launch slam_toolbox online_async_launch.py
+ros2 launch 5_slam slam.launch.py
+ros2 launch 7_sensor_fustion sensor_fusion_slam.launch.py
+
+Nav2 내비게이션 및 노드 상태 확인
+ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/world_map.yaml use_sim_time:=true
+ros2 lifecycle get /planner_server /behavior_server /controller_server /bt_navigator (모두 active [3] 확인)
+
+기타 노드/토픽 확인
+ros2 run 4_transform simple_escape
+ros2 topic list | grep map
