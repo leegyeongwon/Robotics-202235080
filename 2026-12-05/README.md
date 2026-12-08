@@ -64,6 +64,8 @@ How does it work:
 - Execute Rviz2 and load the configuration from `~/.rviz2/turtlebot_world_example.rviz`
 - Execute `ros2 run 4_transform simple_escape.py`
 
+<br>
+ 
 #### random_motion.py  
 Publishes TwistStamped velocity commands to /cmd_vel at 5 Hz with a constant linear.x (0.3) and random angular.z (-2.5 to 1.8).  
 
@@ -78,6 +80,8 @@ What does it work:
 - Execute `gz_sim.launch.py` of the `ros_gz_sim` package  
 - Execute `robot_state_publisher.launch.py` of the `turtlebot3_gazebo` package
 - Execute `spawn_turtlebot3.launch.py` of the `turtlebot3_gazebo` package
+
+<br>
 
 #### custom_world.world
 A custom world include some Obstacles and walls
@@ -96,6 +100,8 @@ How does it work:
 - Execute `online_async_launch.py` of the `slam_toolbox` package
 - Execute Rviz2 and load the configuration from `~/.rviz2/turtlebot_world_example.rviz`
 - Execute `ros2 run 4_transform simple_escape.py`
+
+<br>
 
 #### ekf.yaml
 Copied a file from ros2 package and edited it. 
