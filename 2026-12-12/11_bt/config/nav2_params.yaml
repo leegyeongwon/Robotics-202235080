@@ -103,7 +103,7 @@ controller_server:
       yaw_goal_tolerance: 0.25
     FollowPath:
       plugin: "nav2_mppi_controller::MPPIController"
-      time_steps: 56
+      time_steps: 56                # 예측 스텝 수 (time_steps * model_dt = 2.8초 앞까지 예측)
       model_dt: 0.05
       batch_size: 2000
       ax_max: 3.0
@@ -135,26 +135,26 @@ controller_server:
         "ConstraintCritic", "CostCritic", "GoalCritic",
         "GoalAngleCritic", "PathAlignCritic", "PathFollowCritic",
         "PathAngleCritic", "PreferForwardCritic"]
-      ConstraintCritic:
-        enabled: true
-        cost_power: 1
+      ConstraintCritic:  # 물리 한계 제한  # critic의 기여는 cost_weight * c^cost_power에 비례
+        enabled: true                   # cost_power가 1이면 비용 증가 -> 선형
+        cost_power: 1                   # 2이상이면 작은 비용은 작게 두고 비용이 커지면 페널티 급격히 키워 나쁜걸 강하게 걸러냄
         cost_weight: 4.0
-      GoalCritic:
+      GoalCritic:        # 목표 지점 접근 유도
         enabled: true
         cost_power: 1
         cost_weight: 5.0
         threshold_to_consider: 1.4
-      GoalAngleCritic:
+      GoalAngleCritic:   # 목표 지점 도착 시 최종 각도 정렬
         enabled: true
         cost_power: 1
         cost_weight: 3.0
         threshold_to_consider: 0.5
-      PreferForwardCritic:
+      PreferForwardCritic:  # 후진 억제 및 전진 주행 선호
         enabled: true
         cost_power: 1
         cost_weight: 5.0
         threshold_to_consider: 0.5
-      CostCritic:
+      CostCritic:           # costmap기준 안전도 감시
         enabled: true
         cost_power: 1
         cost_weight: 3.81
@@ -164,22 +164,22 @@ controller_server:
         collision_cost: 1000000.0
         near_goal_distance: 1.0
         trajectory_point_step: 2
-      PathAlignCritic:
+      PathAlignCritic:      # Global Path와 일치 정도 감지
         enabled: true
         cost_power: 1
         cost_weight: 14.0
         max_path_occupancy_ratio: 0.05
         trajectory_point_step: 4
         threshold_to_consider: 0.5
-        offset_from_furthest: 20          # MPPIrk tlabffpdltus gks qnqnsdptj 20qjsWo dkvdmf qkfkqhf rjtdlek
+        offset_from_furthest: 20          # MPPI 시뮬레이션 한 부분에서 20번째 앞을 바라볼 것이다
         use_path_orientations: false
-      PathFollowCritic:
+      PathFollowCritic:      # Global Path와 거리 감시
         enabled: true
         cost_power: 1
         cost_weight: 5.0
         offset_from_furthest: 5
         threshold_to_consider: 1.4
-      PathAngleCritic:
+      PathAngleCritic:       # Global Path의 waypoint 방향감시
         enabled: true
         cost_power: 1
         cost_weight: 2.0
@@ -200,15 +200,15 @@ local_costmap:
       global_frame: odom
       robot_base_frame: base_link
       rolling_window: true
-      width: 3
-      height: 3
+      width: 3                # 좁은 공간에서 로컬 윈도우 크기
+      height: 3               
       resolution: 0.05
-      robot_radius: 0.22
+      robot_radius: 0.22      # 튜닝할 것
       plugins: ["voxel_layer", "inflation_layer"]
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
-        cost_scaling_factor: 3.0
-        inflation_radius: 0.70
+        cost_scaling_factor: 3.0    # 클수록 장애물 근처 비용이 감소
+        inflation_radius: 0.70      
       voxel_layer:
         plugin: "nav2_costmap_2d::VoxelLayer"
         enabled: True
@@ -241,7 +241,7 @@ global_costmap:
       publish_frequency: 1.0
       global_frame: map
       robot_base_frame: base_link
-      robot_radius: 0.5            # defualt is 0.22 but real burger radius 0.105
+      robot_radius: 0.5            # defualt is 0.22 but real burger radius 0.105 -> 변경
       resolution: 0.05             # no diffrence in rviz2 but in real, it changed. maybe a bug 
       track_unknown_space: true
       plugins: ["static_layer", "obstacle_layer", "inflation_layer"]
@@ -263,9 +263,9 @@ global_costmap:
         plugin: "nav2_costmap_2d::StaticLayer"
         map_subscribe_transient_local: True
       inflation_layer:                        #asdfasdf
-        plugin: "nav2_costmap_2d::InflationLayer"
-        cost_scaling_factor: 3.0
-        inflation_radius: 0.7
+        plugin: "nav2_costmap_2d::InflationLayer"   
+        cost_scaling_factor: 3.0              # 여기 
+        inflation_radius: 0.7                 # 여기
       always_send_full_costmap: True
 
 # The yaml_filename does not need to be specified since it going to be set by defaults in launch.
