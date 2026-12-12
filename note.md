@@ -209,3 +209,21 @@ Not perfect, current smaple + new sample of all around a map
 
 
 ## 4. RTOS based high-low level peristalsis
+
+
+
+
+
+
+
+
+
+
+
+
+dlszhej dlfrdjtj rPtksgotj chlwhdwjrdmfh so fhqhtdl djel dlTsmswl
+
+nav2_param.yaml edit, cost map MPPI edit
+PCB robot state publisher -> static TF
+/odom subscribe -> dynamic_tf braodcast (need code)
+nav2_bringup take from 10 package
