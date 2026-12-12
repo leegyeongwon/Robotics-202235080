@@ -47,16 +47,15 @@ class SimpleYawObstacleAvoider(Node):
         _, _, self.current_yaw = euler_from_quaternion(quat)
 
     def scan_callback(self, scan: LaserScan):
-        left_vals = [
-            d for d in scan.ranges[:31] if math.isfinite(d)
-        ]
+        # 왼쪽 30도 거리 장애물까지의 거리값과 그 평균
+        left_vals = [d for d in scan.ranges[:31] if math.isfinite(d)]
         left_avg = sum(left_vals) / len(left_vals) if left_vals else 0.0
 
-        right_vals = [
-            d for d in scan.ranges[-30:] if math.isfinite(d)
-        ]
+        # 오른쪽 30도 장애물까지의 거리값과 그 평균
+        right_vals = [d for d in scan.ranges[-30:] if math.isfinite(d)]
         right_avg = sum(right_vals) / len(right_vals) if right_vals else 0.0
 
+        # 가장 가까운 거리 추출
         front_vals = left_vals + right_vals
         front_min = min(front_vals) if front_vals else float('inf')
 
@@ -64,18 +63,23 @@ class SimpleYawObstacleAvoider(Node):
 
         if self.state == "MOVE":
 
+            # 임계값보다 멀다면 그대로 직진
             if front_min >= self.front_threshold:
                 ts.twist.linear.x = self.linear_speed
                 ts.twist.angular.z = 0.0
 
+            # 임계값보다 가까우면 돌기 (공간이 많은 방향으로)
             else:
                 turn_dir = 1 if left_avg > right_avg else -1
 
+                # 어느 방향으로 돌았는지 히스토리에 기록
                 self.turn_history.append(turn_dir)
 
+                # 데이터가 버퍼 크기를 넘어가면 삭제
                 if len(self.turn_history) > self.max_turn_history:
                     self.turn_history.pop(0)
 
+                # 인덱스 0과 2번이 같으면 (왼오왼 혹은 오왼오) 탈출, 아니면 단순 회전
                 if (len(self.turn_history) == 3 and self.turn_history[0] == self.turn_history[2]):
                     self.state = "ESCAPE"
                     self.escape_phase = "BACKUP"
@@ -90,6 +94,7 @@ class SimpleYawObstacleAvoider(Node):
                     ts.twist.angular.z = self.angular_speed * turn_dir
 
 
+        # 단순 회전. 방향은 공간이 넓은 쪽으로
         elif self.state == "TURN":
 
             angle_diff = self.normalize_angle(
@@ -105,14 +110,18 @@ class SimpleYawObstacleAvoider(Node):
                 self.state = "MOVE"
 
 
+        # 탈출 상태
         elif self.state == "ESCAPE":
+            # 후진
             if self.escape_phase == "BACKUP":
 
                 elapsed = time.monotonic() - self.backup_start_time
 
+                # 1.5초간 후진
                 if elapsed < self.backup_duration:
                     ts.twist.linear.x = self.backup_speed
 
+                # 후진 완료 후 방향 설정 및 회전 준비
                 else:
                     self.escape_direction = (
                         1 if left_avg > right_avg else -1
@@ -123,9 +132,10 @@ class SimpleYawObstacleAvoider(Node):
                         + self.escape_direction * self.escape_angle
                     )
 
-                    self.escape_phase = "TURN"
+                    self.escape_phase = "ESCAPE_TURN"
 
-            elif self.escape_phase == "TURN":
+            # 회전 (TURN과 같은 로직)
+            elif self.escape_phase == "ESCAPE_TURN":
 
                 angle_diff = self.normalize_angle(
                     self.target_yaw - self.current_yaw
@@ -140,6 +150,7 @@ class SimpleYawObstacleAvoider(Node):
                 else:
                     self.state = "MOVE"
                     self.turn_history.clear()
+
 
         self.cmd_pub.publish(ts)
 

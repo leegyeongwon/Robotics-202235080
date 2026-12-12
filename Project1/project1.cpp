@@ -254,7 +254,7 @@ void loop() {
             delay(50);
 
             goBack();
-            delay(1000);   // 1000ms 동안 후진한 뒤 다시 전진
+            delay(1000);   // 1000ms 동안 후진
 
             if(isObstacleDetected(225, 359) && isObstacleDetected(45, 135)) {
                 Serial.println("좌우 장애물 있음 후진");

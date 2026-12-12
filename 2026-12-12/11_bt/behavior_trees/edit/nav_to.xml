@@ -13,18 +13,31 @@
                          default_planner="GridBased"
                          selected_planner="{selected_planner}"/>
         <RateController hz="1.0">
-          <RecoveryNode name="ComputePathToPose"
-                        number_of_retries="1">
-            <ComputePathToPose goal="{goal}"
-                               planner_id="{selected_planner}"
-                               path="{path}"
-                               error_code_id="{compute_path_error_code}"/>
-            <Sequence>
-              <WouldAPlannerRecoveryHelp error_code="{compute_path_error_code}"/>
-              <ClearEntireCostmap name="ClearGlobalCostmap-Context"
-                                  service_name="global_costmap/clear_entirely_global_costmap"/>
-            </Sequence>
-          </RecoveryNode>
+          <Sequence name="ComputeAndSmoothPath">
+            <RecoveryNode name="ComputePathToPose"
+                          number_of_retries="1">
+              <ComputePathToPose goal="{goal}"
+                                 planner_id="{selected_planner}"
+                                 path="{raw_path}"
+                                 error_code_id="{compute_path_error_code}"/>
+              <Sequence>
+                <WouldAPlannerRecoveryHelp error_code="{compute_path_error_code}"/>
+                <ClearEntireCostmap name="ClearGlobalCostmap-Context"
+                                    service_name="global_costmap/clear_entirely_global_costmap"/>
+              </Sequence>
+            </RecoveryNode>
+            <Fallback name="SmoothOrUseRawPath">
+              <SmoothPath unsmoothed_path="{raw_path}"
+                          check_for_collisions="true"
+                          smoother_id="simple_smoother"
+                          smoothed_path="{path}"
+                          smoothing_duration="{smoothing_duration}"
+                          was_completed="{was_completed}"
+                          error_code_id="{smoother_error_code}"/>
+              <SetBlackboard value="{raw_path}"
+                             output_key="path"/>
+            </Fallback>
+          </Sequence>
         </RateController>
         <RecoveryNode name="FollowPath"
                       number_of_retries="1">
@@ -166,6 +179,30 @@
                   type="int">Number of retries.</input_port>
     </Control>
     <Control ID="RoundRobin"/>
+    <Action ID="SmoothPath">
+      <input_port name="unsmoothed_path"
+                  type="nav_msgs::msg::Path">The blackboard variable or hard-coded input path to smooth.</input_port>
+      <input_port name="max_smoothing_duration"
+                  default="3.0"
+                  type="double">Maximum time to smooth for (seconds).</input_port>
+      <input_port name="check_for_collisions"
+                  default="false"
+                  type="bool">Whether to check the output smoothed path for collisions.</input_port>
+      <input_port name="smoother_id"
+                  type="string">The smoother plugin ID to use for smoothing in the smoother server.</input_port>
+      <input_port name="server_name"
+                  type="string">Action server name. If not specified, `smooth_path` is used.</input_port>
+      <input_port name="server_timeout"
+                  type="chrono::milliseconds">Action server timeout (ms). If not provided, uses the BT Navigator's `default_server_timeout` parameter value (20 ms by default).</input_port>
+      <output_port name="smoothed_path"
+                   type="nav_msgs::msg::Path">The output blackboard variable to assign the smoothed path to.</output_port>
+      <output_port name="smoothing_duration"
+                   type="double">The actual duration used for smoothing.</output_port>
+      <output_port name="was_completed"
+                   type="bool">Indicates if the smoothing process was completed. Will return `false` if `check_for_collisions` is set to `true` and a collision is detected.</output_port>
+      <output_port name="error_code_id"
+                   type="uint16">Follow smoother error code. See `SmoothPath` action for the enumerated set of error code definitions.</output_port>
+    </Action>
     <Action ID="Spin">
       <input_port name="spin_dist"
                   default="1.57"
