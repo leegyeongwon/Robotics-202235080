@@ -1,0 +1,20 @@
+[2.403s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/src/final_project': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/final_project build --build-base /home/edu47/robot_navigation/colcon_ws/build/final_project/build install --record /home/edu47/robot_navigation/colcon_ws/build/final_project/install.log --install-scripts $base/lib/final_project --single-version-externally-managed install_data
+[2.701s] running egg_info
+[2.724s] writing ../../build/final_project/final_project.egg-info/PKG-INFO
+[2.725s] writing dependency_links to ../../build/final_project/final_project.egg-info/dependency_links.txt
+[2.725s] writing requirements to ../../build/final_project/final_project.egg-info/requires.txt
+[2.725s] writing top-level names to ../../build/final_project/final_project.egg-info/top_level.txt
+[2.772s] reading manifest file '../../build/final_project/final_project.egg-info/SOURCES.txt'
+[2.773s] writing manifest file '../../build/final_project/final_project.egg-info/SOURCES.txt'
+[2.773s] running build
+[2.773s] running build_py
+[2.773s] running install
+[2.784s] running install_lib
+[2.813s] running install_data
+[2.813s] copying launch/spawn_my_burger_edit.launch.py -> /home/edu47/robot_navigation/colcon_ws/install/final_project/share/final_project/launch
+[2.814s] running install_egg_info
+[2.841s] removing '/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project-0.0.0-py3.12.egg-info' (and everything under it)
+[2.841s] Copying ../../build/final_project/final_project.egg-info to /home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages/final_project-0.0.0-py3.12.egg-info
+[2.841s] running install_scripts
+[3.009s] writing list of installed files to '/home/edu47/robot_navigation/colcon_ws/build/final_project/install.log'
+[3.041s] Invoked command in '/home/edu47/robot_navigation/colcon_ws/src/final_project' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/build/final_project/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/final_project build --build-base /home/edu47/robot_navigation/colcon_ws/build/final_project/build install --record /home/edu47/robot_navigation/colcon_ws/build/final_project/install.log --install-scripts $base/lib/final_project --single-version-externally-managed install_data

@@ -1,0 +1,570 @@
+[0.011s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_setup:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/3_lidar/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/edu47/robot_navigation/colcon_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent
+[0.057s] -- The C compiler identification is GNU 13.3.0
+[0.066s] -- Detecting C compiler ABI info
+[0.131s] -- Detecting C compiler ABI info - done
+[0.137s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.137s] -- Detecting C compile features
+[0.138s] -- Detecting C compile features - done
+[0.193s] -- The CXX compiler identification is GNU 13.3.0
+[0.204s] -- Detecting CXX compiler ABI info
+[0.299s] -- Detecting CXX compiler ABI info - done
+[0.306s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.307s] -- Detecting CXX compile features
+[0.307s] -- Detecting CXX compile features - done
+[0.337s] -- Configuring done (0.3s)
+[0.339s] -- Generating done (0.0s)
+[0.340s] -- Build files have been written to: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent
+[0.343s] Invoked command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_setup:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/3_lidar/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/edu47/robot_navigation/colcon_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent
+[0.344s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_setup:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/3_lidar/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent -- -j16 -l16
+[0.388s] [  6%] [34m[1mCreating directories for 'xrceagent'[0m
+[0.406s] [ 12%] [34m[1mPerforming download step (git clone) for 'xrceagent'[0m
+[0.419s] Cloning into 'xrceagent'...
+[4.573s] HEAD is now at 7362281 Release v2.4.3
+[4.614s] [ 18%] [34m[1mPerforming update step for 'xrceagent'[0m
+[4.634s] [ 25%] [34m[1mNo patch step for 'xrceagent'[0m
+[4.658s] [ 31%] [34m[1mPerforming configure step for 'xrceagent'[0m
+[4.665s] loading initial cache file /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake
+[4.710s] -- The C compiler identification is GNU 13.3.0
+[4.722s] -- Detecting C compiler ABI info
+[4.795s] -- Detecting C compiler ABI info - done
+[4.804s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.804s] -- Detecting C compile features
+[4.804s] -- Detecting C compile features - done
+[4.842s] -- The CXX compiler identification is GNU 13.3.0
+[4.854s] -- Detecting CXX compiler ABI info
+[4.930s] -- Detecting CXX compiler ABI info - done
+[4.938s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.938s] -- Detecting CXX compile features
+[4.938s] -- Detecting CXX compile features - done
+[4.970s] -- Configuring done (0.3s)
+[4.972s] -- Generating done (0.0s)
+[4.972s] -- Build files have been written to: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[4.987s] [ 37%] [34m[1mPerforming build step for 'xrceagent'[0m
+[5.028s] [  6%] [34m[1mCreating directories for 'spdlog'[0m
+[5.048s] [ 12%] [34m[1mPerforming download step (git clone) for 'spdlog'[0m
+[5.068s] Cloning into 'spdlog'...
+[13.459s] HEAD is now at eb322062 Bump version to 1.9.2
+[13.530s] [ 18%] [34m[1mPerforming update step for 'spdlog'[0m
+[13.595s] [ 25%] [34m[1mNo patch step for 'spdlog'[0m
+[13.684s] [ 31%] [34m[1mPerforming configure step for 'spdlog'[0m
+[13.692s] loading initial cache file /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/tmp/spdlog-cache-.cmake
+[13.734s] -- The CXX compiler identification is GNU 13.3.0
+[13.749s] -- Detecting CXX compiler ABI info
+[13.897s] -- Detecting CXX compiler ABI info - done
+[13.905s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[13.905s] -- Detecting CXX compile features
+[13.905s] -- Detecting CXX compile features - done
+[13.906s] -- Build spdlog: 1.9.2
+[13.908s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[13.986s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[13.986s] -- Found Threads: TRUE  
+[13.986s] -- Build type: Release
+[13.987s] -- Generating example(s)
+[13.987s] -- Generating install
+[13.994s] -- Configuring done (0.3s)
+[13.999s] -- Generating done (0.0s)
+[14.000s] -- Build files have been written to: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/src/spdlog-build
+[14.026s] [ 37%] [34m[1mPerforming build step for 'spdlog'[0m
+[14.110s] [ 10%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o[0m
+[14.110s] [ 20%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o[0m
+[14.111s] [ 30%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o[0m
+[14.111s] [ 40%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o[0m
+[14.114s] [ 50%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/async.cpp.o[0m
+[14.116s] [ 60%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o[0m
+[14.127s] [ 70%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/fmt.cpp.o[0m
+[19.284s] [ 80%] [32m[1mLinking CXX static library libspdlog.a[0m
+[19.354s] [ 80%] Built target spdlog
+[19.395s] [ 90%] [32mBuilding CXX object example/CMakeFiles/example.dir/example.cpp.o[0m
+[22.268s] [100%] [32m[1mLinking CXX executable example[0m
+[22.329s] [100%] Built target example
+[22.351s] [ 43%] [34m[1mPerforming install step for 'spdlog'[0m
+[22.422s] [ 80%] Built target spdlog
+[22.450s] [100%] Built target example
+[22.480s] [36mInstall the project...[0m
+[22.498s] -- Install configuration: "Release"
+[22.498s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include
+[22.498s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog
+[22.498s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg
+[22.498s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/env.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/argv.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog-inl.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/stopwatch.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/tweakme.h
+[22.499s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fwd.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/formatter.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger-inl.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/console_globals.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/fmt_helper.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/windows_include.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os-inl.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry-inl.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os.h
+[22.500s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/null_mutex.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper-inl.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer-inl.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client-windows.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool-inl.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/mpmc_blocking_q.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg-inl.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h
+[22.501s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/circular_q.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker-inl.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer-inl.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/chrono.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/compile.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/fmt.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bin_to_hex.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/xchar.h
+[22.502s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/ostr.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common-inl.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger-inl.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink-inl.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/syslog_sink.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks-inl.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ostream_sink.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/android_sink.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/daily_file_sink.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/hourly_file_sink.h
+[22.503s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dup_filter_sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink-inl.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink-inl.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks-inl.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/msvc_sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink-inl.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/qt_sinks.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ringbuffer_sink.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink-inl.h
+[22.504s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink-inl.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/null_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/mongo_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/win_eventlog_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/systemd_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/tcp_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dist_sink.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter-inl.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/version.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/libspdlog.a
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled/
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//chrono.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//color.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//locale.h
+[22.505s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//core.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//printf.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//compile.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//args.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//os.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ostream.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//xchar.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format-inl.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ranges.h
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/pkgconfig/spdlog.pc
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfig.cmake
+[22.506s] -- Installing: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[22.527s] [ 50%] [34m[1mCompleted 'spdlog'[0m
+[22.585s] [ 50%] Built target spdlog
+[22.617s] [ 56%] [34m[1mCreating directories for 'uagent'[0m
+[22.651s] [ 62%] [34m[1mNo download step for 'uagent'[0m
+[22.685s] [ 68%] [34m[1mNo update step for 'uagent'[0m
+[22.723s] [ 75%] [34m[1mNo patch step for 'uagent'[0m
+[22.759s] [ 81%] [34m[1mPerforming configure step for 'uagent'[0m
+[22.780s] loading initial cache file /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake
+[22.786s] -- Setting build type to 'Release' as none was specified.
+[22.798s] -- Found TinyXML2: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[22.891s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[22.893s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[23.003s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[23.004s] -- Found Threads: TRUE  
+[23.008s] -- Configuring done (0.2s)
+[23.017s] -- Generating done (0.0s)
+[23.018s] -- Build files have been written to: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[23.035s] [ 87%] [34m[1mPerforming build step for 'uagent'[0m
+[23.080s] [  2%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[23.080s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[23.080s] [  7%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[23.081s] [  9%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o[0m
+[23.082s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[23.083s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[23.083s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[23.084s] [ 19%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[23.085s] [ 21%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o[0m
+[23.085s] [ 23%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[23.085s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[23.087s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[23.089s] [ 30%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o[0m
+[23.093s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[23.094s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[23.094s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[23.957s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[23.996s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[24.200s] [ 45%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[24.220s] [ 47%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[24.223s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[24.603s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[24.657s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[24.830s] [ 57%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[25.885s] [ 59%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[26.971s] [ 61%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[27.171s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[27.187s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[27.403s] [ 69%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[27.458s] [ 71%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[27.615s] [ 73%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[28.241s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[28.486s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[30.072s] [ 80%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[30.084s] [ 83%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[30.582s] [ 85%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[30.674s] [ 88%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[30.729s] [ 90%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[31.034s] [ 92%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o[0m
+[31.077s] [ 95%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o[0m
+[31.170s] [ 97%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o[0m
+[36.465s] [100%] [32m[1mLinking CXX shared library libmicroxrcedds_agent.so[0m
+[36.630s] [100%] Built target microxrcedds_agent
+[36.663s] [34m[1mNo install step for 'uagent'[0m
+[36.698s] [34m[1mCompleted 'uagent'[0m
+[36.741s] Built target uagent
+[36.796s] [ 43%] [34m[1mPerforming install step for 'xrceagent'[0m
+[36.906s] [100%] Built target microxrcedds_agent
+[36.919s] [36mInstall the project...[0m
+[36.927s] -- Install configuration: "Release"
+[36.927s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3
+[36.929s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4
+[36.929s] -- Set non-toolchain portion of runtime path of "/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3" to ""
+[36.929s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so
+[36.929s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent
+[36.929s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/subscriber
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/types
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[36.930s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp
+[36.931s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp
+[36.931s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/processor
+[36.931s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp
+[36.931s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/Root.hpp
+[36.931s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/logger
+[36.931s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/participant
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/session
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[36.932s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/Agent.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/reader
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/object
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/topic
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/p2p
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/publisher
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/message
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/replier
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/datawriter
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[36.933s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/visibility.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/scheduler
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/requester
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/datareader
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/custom
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[36.934s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/udp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/can
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/util
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[36.935s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp
+[36.936s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/uxr/agent/config.hpp
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/microxrcedds_agent/LICENSE
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[36.937s] -- Up-to-date: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent
+[36.937s] -- Up-to-date: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/cfg
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/cfg/env.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/cfg/argv.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/cfg/helpers-inl.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/cfg/helpers.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/spdlog.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/spdlog-inl.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/stopwatch.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/async.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/logger.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/pattern_formatter.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/tweakme.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fwd.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/formatter.h
+[36.937s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/async_logger-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/console_globals.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/fmt_helper.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/windows_include.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/os-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/registry-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/os.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/null_mutex.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/log_msg_buffer.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/file_helper-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/log_msg.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/backtracer-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/tcp_client-windows.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/thread_pool-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/registry.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/periodic_worker.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/mpmc_blocking_q.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/log_msg-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/synchronous_factory.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/circular_q.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/thread_pool.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/periodic_worker-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/tcp_client.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/file_helper.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/log_msg_buffer-inl.h
+[36.938s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/details/backtracer.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/chrono.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/color.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/locale.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/core.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/printf.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/compile.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/args.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/os.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/ostream.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/format.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/xchar.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/format-inl.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bundled/ranges.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/chrono.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/compile.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/fmt.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/bin_to_hex.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/xchar.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/fmt/ostr.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/common-inl.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/common.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/logger-inl.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/sink-inl.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/syslog_sink.h
+[36.939s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/ostream_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/android_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/daily_file_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/hourly_file_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/dup_filter_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/base_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/msvc_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/qt_sinks.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/ringbuffer_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/base_sink-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink-inl.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/null_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/mongo_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/win_eventlog_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/systemd_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/tcp_sink.h
+[36.940s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/sinks/dist_sink.h
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/async_logger.h
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/pattern_formatter-inl.h
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/include/spdlog/version.h
+[36.941s] -- Up-to-date: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/libspdlog.a
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/pkgconfig
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/pkgconfig/spdlog.pc
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/cmake
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/cmake/spdlog
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfig.cmake
+[36.941s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[36.958s] [ 50%] [34m[1mCompleted 'xrceagent'[0m
+[37.015s] [ 50%] Built target xrceagent
+[37.053s] [ 56%] [34m[1mCreating directories for 'micro_ros_agent'[0m
+[37.079s] [ 62%] [34m[1mNo download step for 'micro_ros_agent'[0m
+[37.141s] [ 68%] [34m[1mNo update step for 'micro_ros_agent'[0m
+[37.189s] [ 75%] [34m[1mNo patch step for 'micro_ros_agent'[0m
+[37.234s] [ 81%] [34m[1mPerforming configure step for 'micro_ros_agent'[0m
+[37.252s] loading initial cache file /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake
+[37.264s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[37.396s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[37.589s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[37.592s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[37.711s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[37.712s] -- Found Threads: TRUE  
+[37.716s] -- Found rosidl_cmake: 4.6.10 (/opt/ros/jazzy/share/rosidl_cmake/cmake)
+[37.718s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[37.734s] -- Found fastrtps_cmake_module: 3.6.4 (/opt/ros/jazzy/share/fastrtps_cmake_module/cmake)
+[37.738s] -- Found rmw_dds_common: 3.1.1 (/opt/ros/jazzy/share/rmw_dds_common/cmake)
+[37.775s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[37.789s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[37.796s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[37.814s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[37.830s] -- Found rmw_fastrtps_shared_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_shared_cpp/cmake)
+[37.858s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[37.861s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[37.864s] -- Found ament_cmake_gtest: 2.5.7 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[37.864s] -- Found micro_ros_msgs: 5.0.2 (/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake)
+[37.944s] -- Configuring done (0.7s)
+[37.949s] -- Generating done (0.0s)
+[37.951s] -- Build files have been written to: /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent
+[37.978s] [ 87%] [34m[1mPerforming build step for 'micro_ros_agent'[0m
+[38.073s] [ 16%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o[0m
+[38.075s] [ 33%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o[0m
+[38.076s] [ 50%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o[0m
+[38.082s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o[0m
+[38.086s] [ 83%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o[0m
+[40.486s] [100%] [32m[1mLinking CXX executable micro_ros_agent[0m
+[40.688s] [100%] Built target micro_ros_agent
+[40.712s] [34m[1mNo install step for 'micro_ros_agent'[0m
+[40.742s] [34m[1mCompleted 'micro_ros_agent'[0m
+[40.768s] Built target micro_ros_agent
+[40.775s] Invoked command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_setup:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/3_lidar/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent -- -j16 -l16
+[40.776s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_setup:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/3_lidar/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent
+[40.782s] -- Install configuration: ""
+[40.782s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent
+[40.782s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent
+[40.782s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh
+[40.782s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv
+[40.782s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake
+[40.783s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/package.xml
+[40.784s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent
+[40.784s] -- Set non-toolchain portion of runtime path of "/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent" to ""
+[40.784s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/launch
+[40.784s] -- Installing: /home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py
+[40.785s] Invoked command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_setup:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib:/home/edu47/robot_navigation/colcon_ws/install/micro_ros_agent/lib:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/final_project/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/custom_interfaces/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/9_navigation/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/3_lidar/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/11_bt/lib/python3.12/site-packages:/home/edu47/robot_navigation/colcon_ws/install/10_costmap/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/edu47/robot_navigation/colcon_ws/build/micro_ros_agent

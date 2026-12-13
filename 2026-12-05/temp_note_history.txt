@@ -134,6 +134,12 @@ ros2 launch 9_navigation my_nav_world.launch.py
 ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/custom_world.yaml use_sim_time:=true autostart:=true
 
 
+ros2 launch slam_toolbox online_async_launch.py
+
+ros2 launch nav2_bringup bringup_launch.py map:=$HOME/robot_navigation/colcon_ws/map/narrow_map.yaml use_sim_time:=true autostart:=true
+ros2 launch 11_bt bringup.launch.py map:=$HOME/robot_navigation/colcon_ws/map/narrow_map.yaml use_sim_time:=true autostart:=true
+
+
 10_costmap
 cp /opt/ros/jazzy/share/nav2_bringup/launch/bringup_launch.py launch/
 cp /opt/ros/jazzy/share/nav2_bringup/params/nav2_params.yaml config/
@@ -152,7 +158,7 @@ Add here dijkstra, a* algorithm
 
 
 
-
+** jazzy/ share/ tur gazebo /launch /robot state publisher
 
 
 
