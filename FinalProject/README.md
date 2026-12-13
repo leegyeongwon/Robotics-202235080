@@ -19,10 +19,10 @@ Gazebo 시뮬레이션 환경에서 제공되던 다양한 데이터(TF, Odometr
 1. 프로젝트 #1                                                                                        (1_OK)
     - 저수준 장애물 회피 주행 알고리즘 설명                                                        (V)
     - 시연 영상                                                                              (V)
-2. `3_lidar` 패키지의 탈출 기재를 포함한 최종 장애물 회피 주행. 나는 이게 4에 있음. simple_escape.py                        
-    - 알고리즘 설명 (FSM Diagram 이미지도 포함하여 State 및 Transition에 집중하여 설명)
-    - 코드 리뷰
-    - 해당 코드로 `custom_world.world` 맵핑 시연 영상
+2. `3_lidar` 패키지의 탈출 기재를 포함한 최종 장애물 회피 주행. 나는 이게 4에 있음. simple_escape.py           (2_OK)             
+    - 알고리즘 설명 (FSM Diagram 이미지도 포함하여 State 및 Transition에 집중하여 설명)                     (V)
+    - 코드 리뷰                                                                                     (V)
+    - 해당 코드로 `custom_world.world` 맵핑 시연 영상                                                   (V)
 3. `narrow_world.world` 월드에서 동서남북 모든 방 자율주행
     - 시연 영상 (시간상 빨리감기 편집하여 영상 시연하는 것을 추천)
     - Costmap 파라미터 튜닝 설명 (local과 global 파라미터 각각 어떻게 설정하였는지, 왜 다르게 설정하였는지 설명)
@@ -82,19 +82,19 @@ colcon_ws/
         │   └── pcb_robot_state_publisher.launch.py
         │
         ├── resource/
-        │   └── final_project
+        │   └── final_project            v
         │
         ├── test/
-        │   └── ...
+        │   └── ...                        v
         │
         ├── urdf/
-        │   └── pcb_robot.urdf
+        │   └── pcb_robot.urdf              v
         │
         ├── worlds/
-        │   ├── custom_world.world
-        │   └── narrow_world.world
-        │
-        ├── package.xml
+        │   ├── custom_world.world            v
+        │   └── narrow_world.world           v
+        │ 
+        ├── package.xml                         v
         ├── setup.cfg
         └── setup.py
 ```
@@ -124,7 +124,7 @@ firmware/
     
 ```
 
-### 3. 스크립트 파일                                 ()
+### 3. 스크립트 파일                                 (V)
 ```text
 scripts/
 ├── arduino-ide

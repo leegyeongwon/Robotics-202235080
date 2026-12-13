@@ -1,0 +1,39 @@
+[2.699s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/src/5_slam': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/build/5_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/5_slam build --build-base /home/edu47/robot_navigation/colcon_ws/build/5_slam/build install --record /home/edu47/robot_navigation/colcon_ws/build/5_slam/install.log --install-scripts $base/lib/5_slam --single-version-externally-managed install_data
+[3.005s] running egg_info
+[3.005s] creating ../../build/5_slam/5_slam.egg-info
+[3.026s] writing ../../build/5_slam/5_slam.egg-info/PKG-INFO
+[3.026s] writing dependency_links to ../../build/5_slam/5_slam.egg-info/dependency_links.txt
+[3.027s] writing entry points to ../../build/5_slam/5_slam.egg-info/entry_points.txt
+[3.027s] writing requirements to ../../build/5_slam/5_slam.egg-info/requires.txt
+[3.027s] writing top-level names to ../../build/5_slam/5_slam.egg-info/top_level.txt
+[3.027s] writing manifest file '../../build/5_slam/5_slam.egg-info/SOURCES.txt'
+[3.073s] reading manifest file '../../build/5_slam/5_slam.egg-info/SOURCES.txt'
+[3.074s] writing manifest file '../../build/5_slam/5_slam.egg-info/SOURCES.txt'
+[3.074s] running build
+[3.075s] running build_py
+[3.075s] creating /home/edu47/robot_navigation/colcon_ws/build/5_slam/build
+[3.079s] creating /home/edu47/robot_navigation/colcon_ws/build/5_slam/build/lib
+[3.080s] creating /home/edu47/robot_navigation/colcon_ws/build/5_slam/build/lib/5_slam
+[3.080s] copying 5_slam/random_motion.py -> /home/edu47/robot_navigation/colcon_ws/build/5_slam/build/lib/5_slam
+[3.080s] copying 5_slam/__init__.py -> /home/edu47/robot_navigation/colcon_ws/build/5_slam/build/lib/5_slam
+[3.080s] running install
+[3.083s] running install_lib
+[3.110s] creating /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam
+[3.110s] copying /home/edu47/robot_navigation/colcon_ws/build/5_slam/build/lib/5_slam/random_motion.py -> /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam
+[3.110s] copying /home/edu47/robot_navigation/colcon_ws/build/5_slam/build/lib/5_slam/__init__.py -> /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam
+[3.111s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam/random_motion.py to random_motion.cpython-312.pyc
+[3.111s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam/__init__.py to __init__.cpython-312.pyc
+[3.111s] running install_data
+[3.112s] creating /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/ament_index
+[3.112s] creating /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/ament_index/resource_index
+[3.112s] creating /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/ament_index/resource_index/packages
+[3.112s] copying resource/5_slam -> /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/ament_index/resource_index/packages
+[3.112s] copying package.xml -> /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/5_slam
+[3.112s] creating /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/5_slam/launch
+[3.112s] copying launch/slam.launch.py -> /home/edu47/robot_navigation/colcon_ws/install/5_slam/share/5_slam/launch
+[3.112s] running install_egg_info
+[3.139s] Copying ../../build/5_slam/5_slam.egg-info to /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages/5_slam-0.0.0-py3.12.egg-info
+[3.140s] running install_scripts
+[3.293s] Installing random_motion script to /home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/5_slam
+[3.294s] writing list of installed files to '/home/edu47/robot_navigation/colcon_ws/build/5_slam/install.log'
+[3.332s] Invoked command in '/home/edu47/robot_navigation/colcon_ws/src/5_slam' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/build/5_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu47/robot_navigation/colcon_ws/install/5_slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/5_slam build --build-base /home/edu47/robot_navigation/colcon_ws/build/5_slam/build install --record /home/edu47/robot_navigation/colcon_ws/build/5_slam/install.log --install-scripts $base/lib/5_slam --single-version-externally-managed install_data

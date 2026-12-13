@@ -1,0 +1,25 @@
+[0.063s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu47/robot_navigation/colcon_ws/install/final_project:/home/edu47/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu47/robot_navigation/colcon_ws/install/9_navigation:/home/edu47/robot_navigation/colcon_ws/install/8_custom_config:/home/edu47/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu47/robot_navigation/colcon_ws/install/6_gazebo:/home/edu47/robot_navigation/colcon_ws/install/5_slam:/home/edu47/robot_navigation/colcon_ws/install/4_transform:/home/edu47/robot_navigation/colcon_ws/install/3_lidar:/home/edu47/robot_navigation/colcon_ws/install/1_pubsub:/home/edu47/robot_navigation/colcon_ws/install/11_bt:/home/edu47/robot_navigation/colcon_ws/install/10_costmap:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu47/robot_navigation/colcon_ws/build/micro_ros_msgs -- -j16 -l16
+[1.751s] [  1%] Built target micro_ros_msgs__rs
+[1.751s] [  3%] Built target micro_ros_msgs__rosidl_generator_type_description
+[1.751s] [  3%] Built target ament_cmake_python_copy_micro_ros_msgs
+[1.751s] [  5%] Built target micro_ros_msgs__cpp
+[1.751s] [ 25%] Built target micro_ros_msgs__rosidl_generator_c
+[1.752s] [ 34%] Built target micro_ros_msgs__rosidl_typesupport_c
+[1.752s] [ 43%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c
+[1.752s] [ 52%] Built target micro_ros_msgs__rosidl_typesupport_cpp
+[1.752s] [ 61%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
+[1.752s] [ 74%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp
+[1.752s] [ 80%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
+[1.752s] [ 80%] Built target micro_ros_msgs
+[1.752s] [ 81%] Built target micro_ros_msgs__py
+[1.752s] [ 89%] Built target micro_ros_msgs__rosidl_generator_py
+[1.752s] [ 92%] Built target micro_ros_msgs_s__rosidl_typesupport_introspection_c
+[1.753s] [ 96%] Built target micro_ros_msgs_s__rosidl_typesupport_fastrtps_c
+[1.753s] [100%] Built target micro_ros_msgs_s__rosidl_typesupport_c
+[1.753s] running egg_info
+[1.753s] writing micro_ros_msgs.egg-info/PKG-INFO
+[1.753s] writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt
+[1.753s] writing top-level names to micro_ros_msgs.egg-info/top_level.txt
+[1.753s] reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[1.753s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[1.753s] [100%] Built target ament_cmake_python_build_micro_ros_msgs_egg

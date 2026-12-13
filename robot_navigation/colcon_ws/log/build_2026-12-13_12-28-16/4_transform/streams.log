@@ -1,0 +1,58 @@
+[2.772s] Invoking command in '/home/edu47/robot_navigation/colcon_ws/src/4_transform': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/build/4_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/4_transform build --build-base /home/edu47/robot_navigation/colcon_ws/build/4_transform/build install --record /home/edu47/robot_navigation/colcon_ws/build/4_transform/install.log --install-scripts $base/lib/4_transform --single-version-externally-managed install_data
+[3.453s] running egg_info
+[3.454s] creating ../../build/4_transform/4_transform.egg-info
+[3.481s] writing ../../build/4_transform/4_transform.egg-info/PKG-INFO
+[3.481s] writing dependency_links to ../../build/4_transform/4_transform.egg-info/dependency_links.txt
+[3.481s] writing entry points to ../../build/4_transform/4_transform.egg-info/entry_points.txt
+[3.481s] writing requirements to ../../build/4_transform/4_transform.egg-info/requires.txt
+[3.484s] writing top-level names to ../../build/4_transform/4_transform.egg-info/top_level.txt
+[3.484s] writing manifest file '../../build/4_transform/4_transform.egg-info/SOURCES.txt'
+[3.538s] reading manifest file '../../build/4_transform/4_transform.egg-info/SOURCES.txt'
+[3.539s] writing manifest file '../../build/4_transform/4_transform.egg-info/SOURCES.txt'
+[3.539s] running build
+[3.540s] running build_py
+[3.540s] creating /home/edu47/robot_navigation/colcon_ws/build/4_transform/build
+[3.540s] creating /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib
+[3.540s] creating /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.540s] copying 4_transform/tf_listener.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.540s] copying 4_transform/processor.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.540s] copying 4_transform/tf_dynamic.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.540s] copying 4_transform/tf_static.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.541s] copying 4_transform/__init__.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.541s] copying 4_transform/simple_escape.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.541s] copying 4_transform/lidar_mapper.py -> /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform
+[3.541s] running install
+[3.548s] running install_lib
+[3.576s] creating /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.576s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/tf_listener.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.576s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/processor.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.576s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/tf_dynamic.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.576s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/tf_static.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.576s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/__init__.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.577s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/simple_escape.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.577s] copying /home/edu47/robot_navigation/colcon_ws/build/4_transform/build/lib/4_transform/lidar_mapper.py -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform
+[3.578s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/tf_listener.py to tf_listener.cpython-312.pyc
+[3.578s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/processor.py to processor.cpython-312.pyc
+[3.579s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/tf_dynamic.py to tf_dynamic.cpython-312.pyc
+[3.580s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/tf_static.py to tf_static.cpython-312.pyc
+[3.580s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/__init__.py to __init__.cpython-312.pyc
+[3.581s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/simple_escape.py to simple_escape.cpython-312.pyc
+[3.582s] byte-compiling /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform/lidar_mapper.py to lidar_mapper.cpython-312.pyc
+[3.583s] running install_data
+[3.583s] creating /home/edu47/robot_navigation/colcon_ws/install/4_transform/share/ament_index
+[3.583s] creating /home/edu47/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index
+[3.583s] creating /home/edu47/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index/packages
+[3.584s] copying resource/4_transform -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/share/ament_index/resource_index/packages
+[3.584s] copying package.xml -> /home/edu47/robot_navigation/colcon_ws/install/4_transform/share/4_transform
+[3.584s] running install_egg_info
+[3.614s] Copying ../../build/4_transform/4_transform.egg-info to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages/4_transform-0.0.0-py3.12.egg-info
+[3.616s] running install_scripts
+[3.733s] Installing lidar_mapper script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] Installing processor script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] Installing simple_escape script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] Installing tf_dynamic script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] Installing tf_laser_listener script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] Installing tf_listener script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] Installing tf_static script to /home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/4_transform
+[3.734s] writing list of installed files to '/home/edu47/robot_navigation/colcon_ws/build/4_transform/install.log'
+[3.759s] Invoked command in '/home/edu47/robot_navigation/colcon_ws/src/4_transform' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu47/robot_navigation/colcon_ws/build/4_transform/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu47/robot_navigation/colcon_ws/install/4_transform/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/4_transform build --build-base /home/edu47/robot_navigation/colcon_ws/build/4_transform/build install --record /home/edu47/robot_navigation/colcon_ws/build/4_transform/install.log --install-scripts $base/lib/4_transform --single-version-externally-managed install_data
