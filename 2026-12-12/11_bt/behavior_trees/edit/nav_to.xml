@@ -27,15 +27,14 @@
               </Sequence>
             </RecoveryNode>
             <Fallback name="SmoothOrUseRawPath">
-              <SmoothPath unsmoothed_path="{raw_path}"
-                          check_for_collisions="true"
-                          smoother_id="simple_smoother"
+              <SmoothPath smoother_id="simple_smoother"
+                          unsmoothed_path="{raw_path}"
                           smoothed_path="{path}"
-                          smoothing_duration="{smoothing_duration}"
-                          was_completed="{was_completed}"
+                          check_for_collisions="true"
                           error_code_id="{smoother_error_code}"/>
-              <SetBlackboard value="{raw_path}"
-                             output_key="path"/>
+              <!-- 스무딩 실패 시 원본 경로를 그대로 사용 -->
+              <SetBlackboard output_key="path"
+                             value="{raw_path}"/>
             </Fallback>
           </Sequence>
         </RateController>
@@ -180,28 +179,16 @@
     </Control>
     <Control ID="RoundRobin"/>
     <Action ID="SmoothPath">
-      <input_port name="unsmoothed_path"
-                  type="nav_msgs::msg::Path">The blackboard variable or hard-coded input path to smooth.</input_port>
-      <input_port name="max_smoothing_duration"
-                  default="3.0"
-                  type="double">Maximum time to smooth for (seconds).</input_port>
-      <input_port name="check_for_collisions"
-                  default="false"
-                  type="bool">Whether to check the output smoothed path for collisions.</input_port>
-      <input_port name="smoother_id"
-                  type="string">The smoother plugin ID to use for smoothing in the smoother server.</input_port>
-      <input_port name="server_name"
-                  type="string">Action server name. If not specified, `smooth_path` is used.</input_port>
-      <input_port name="server_timeout"
-                  type="chrono::milliseconds">Action server timeout (ms). If not provided, uses the BT Navigator's `default_server_timeout` parameter value (20 ms by default).</input_port>
-      <output_port name="smoothed_path"
-                   type="nav_msgs::msg::Path">The output blackboard variable to assign the smoothed path to.</output_port>
-      <output_port name="smoothing_duration"
-                   type="double">The actual duration used for smoothing.</output_port>
-      <output_port name="was_completed"
-                   type="bool">Indicates if the smoothing process was completed. Will return `false` if `check_for_collisions` is set to `true` and a collision is detected.</output_port>
-      <output_port name="error_code_id"
-                   type="uint16">Follow smoother error code. See `SmoothPath` action for the enumerated set of error code definitions.</output_port>
+      <input_port name="unsmoothed_path" type="nav_msgs::msg::Path">The blackboard variable or hard-coded input path to smooth.</input_port>
+      <input_port name="max_smoothing_duration" type="double" default="3.0">Maximum time to smooth for (seconds).</input_port>
+      <input_port name="check_for_collisions" type="bool" default="false">Whether to check the output smoothed path for collisions.</input_port>
+      <input_port name="smoother_id" type="string">The smoother plugin ID to use for smoothing in the smoother server.</input_port>
+      <input_port name="server_name" type="string">Action server name. If not specified, `smooth_path` is used.</input_port>
+      <input_port name="server_timeout" type="chrono::milliseconds">Action server timeout (ms). If not provided, uses the BT Navigator's `default_server_timeout` parameter value (20 ms by default).</input_port>
+      <output_port name="smoothed_path" type="nav_msgs::msg::Path">The output blackboard variable to assign the smoothed path to.</output_port>
+      <output_port name="smoothing_duration" type="double">The actual duration used for smoothing.</output_port>
+      <output_port name="was_completed" type="bool">Indicates if the smoothing process was completed. Will return `false` if `check_for_collisions` is set to `true` and a collision is detected.</output_port>
+      <output_port name="error_code_id" type="uint16">Follow smoother error code. See `SmoothPath` action for the enumerated set of error code definitions.</output_port>
     </Action>
     <Action ID="Spin">
       <input_port name="spin_dist"

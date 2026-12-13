@@ -1,5 +1,5 @@
 from setuptools import find_packages, setup
-
+from glob import glob
 package_name = '11_bt'
 
 setup(
@@ -10,6 +10,14 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        ('share/' + package_name + '/launch',           
+            glob('launch/*.py')),
+        ('share/' + package_name + '/config',           
+            glob('config/*.yaml')),
+        ('share/' + package_name + '/models/turtlebot3_burger',           
+            glob('models/turtlebot3_burger/*')), 
+        ('share/' + package_name + '/worlds',           
+            ['worlds/narrow_world.world']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

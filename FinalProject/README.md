@@ -1,185 +1,312 @@
-# ================================================
-#   현재 수업 안내 README.md 가져온 상태. 수정 필요
-# ================================================
+# Theoretical Background
 
-# 최종 프로젝트
-본 최종 프로젝트는 **로봇 자율주행: 고수준 판단 및 저수준 제어** 수업에서 학습한 내용을 종합하여 자율주행 시스템을 개발하고 그 결과를 발표하는 것을 목표로 한다. 앞서 수행한 두 개의 프로젝트를 종합하여 결과를 발표하고, Gazebo 시뮬레이션 환경에서 완성한 자율주행 파이프라인을 실제 로봇 하드웨어에 적용한다.
+## Project 1: LiDAR-Based Obstacle Detection & Autonomous Avoidance
 
-Gazebo 시뮬레이션 환경에서 제공되던 다양한 데이터(TF, Odometry 등)가 실제 로봇에서는 어떤 센서 및 하드웨어 정보를 기반으로 계산되고 생성되어야 하는지 분석한다. 이를 바탕으로 실제 로봇의 구동 방식과 센서 구성을 고려하여 필요한 데이터의 계산 과정, ROS2 토픽 및 TF 구조를 직접 설계하고 구현한다. 나아가 각 데이터의 발행 주기와 노드 간 통신 구조를 설계하여 시뮬레이션에서 사용하던 자율주행 파이프라인이 실제 하드웨어에서도 정상적으로 동작하도록 구성한다.
+### 1. LiDAR
 
-최종적으로 시뮬레이션 환경에서 검증한 자율주행 기술을 실제 로봇에 연동함으로써, 고수준 자율주행 판단부터 저수준 모터 제어까지 이어지는 통합 자율주행 시스템을 완성한다.
+LiDAR is a sensing technology that uses laser beams to measure the distance between a sensor and surrounding objects. By collecting distance measurements across multiple angles, a 360-degree LiDAR sensor can detect obstacles and identify their relative positions around the robot.
 
-<br>
+### 2. Obstacle Avoidance
 
----
+Obstacle avoidance is the process of detecting obstacles and selecting an appropriate movement direction to prevent collisions.
 
-<br>
+In this project, the robot compares the measured distance with a predefined threshold of 100 mm (10 cm). When an obstacle is detected within this range in front of the robot, it stops and evaluates the surrounding space to determine an appropriate avoidance direction.
 
-## 최종 프로젝트 구성 및 발표물
-1. 프로젝트 #1                                                                                        (1_OK)
-    - 저수준 장애물 회피 주행 알고리즘 설명                                                        (V)
-    - 시연 영상                                                                              (V)
-2. `3_lidar` 패키지의 탈출 기재를 포함한 최종 장애물 회피 주행. 나는 이게 4에 있음. simple_escape.py           (2_OK)             
-    - 알고리즘 설명 (FSM Diagram 이미지도 포함하여 State 및 Transition에 집중하여 설명)                     (V)
-    - 코드 리뷰                                                                                     (V)
-    - 해당 코드로 `custom_world.world` 맵핑 시연 영상                                                   (V)
-3. `narrow_world.world` 월드에서 동서남북 모든 방 자율주행
-    - 시연 영상 (시간상 빨리감기 편집하여 영상 시연하는 것을 추천)
-    - Costmap 파라미터 튜닝 설명 (local과 global 파라미터 각각 어떻게 설정하였는지, 왜 다르게 설정하였는지 설명)
-    - MPPI 파라미터 튜닝 설명 (단독 critic의 cost 설명보단 여러 critic들의 조합이 어떤 영향을 끼치는지에 집중)
-4. Behavior Tree
-    - RViz2에서 Initial Pose를 의도적으로 잘못 설정하거나 Gazebo 시뮬레이션 환경에서 주행 경로에 장애물을 추가하여 자율주행 실패 상황을 재현
-    - Goal Pose를 설정하여 적절한 Recovery 동작을 통해 Localization을 재수행하고 경로를 재계획함으로써 자율주행을 정상적으로 재개할 수 있는지 테스트
-    - 시연 영상
-    - 수정한 Behavior Tree 스크린샷
-    - Behavior Tree 설명
-5. 로봇 하드웨어 자율주행
-    - Gazebo 시뮬레이션 대신 실제 로봇 하드웨어를 사용하여 주변 환경을 맵핑
-    - 작성된 지도에서 자율주행 실행
-    - 시연 영상
-    - ROS2-MCU 파이프라인 설명 (LiDAR, Encoder, TF, Odometry, Localization 등에 집중하여 설명)
-    - `main.cpp` 코드 리뷰 (특히 각 RTOS Task에 집중하여 설명)
+### 3. Finite State Machine (FSM)
 
-<br>
+A Finite State Machine (FSM) is a control model in which a system operates through a set of predefined states and transitions between them according to specific conditions.
+
+This project uses five states:
+
+- **GO_FRONT:** Moves the robot forward.
+- **STOP:** Stops the robot and evaluates surrounding obstacles.
+- **GO_RIGHT:** Moves the robot to the right.
+- **GO_LEFT:** Moves the robot to the left.
+- **GO_BACK:** Moves the robot backward when both sides are blocked.
+
+The FSM provides a simple and structured way to manage the robot's movement and obstacle avoidance behavior.
 
 ---
 
+## Project 2: ROS 2 Nav2-Based Autonomous Navigation
+
+### 1. ROS 2
+
+ROS2 is a robotics middleware that provides communication and software infrastructure for developing robotic applications.
+
+It enables independent software components, called nodes, to communicate through mechanisms such as Topics, Services, and Actions.
+
+In this project, ROS 2 provides the foundation for integrating robot simulation, navigation, path planning, and control components.
+
+### 2. Costmap
+
+A Costmap is a grid-based representation of the environment that assigns traversal costs to different areas based on obstacles and their proximity.
+
+Nav2 uses two main types of costmaps:
+
+- **Global Costmap:** Represents the environment for global path planning and helps determine a feasible route toward the goal.
+- **Local Costmap:** Represents the robot's nearby environment and supports local navigation and obstacle avoidance.
+
+The robot's footprint or radius and the inflation radius influence how much space the navigation system considers necessary for safe movement.
+
+### 3. Path Planning and Path Following
+
+Autonomous navigation generally involves two main processes:
+
+- **Global Path Planning:** Calculates a route from the robot's current position to the target destination.
+- **Local Path Following:** Generates control commands to move the robot along the planned route while responding to nearby obstacles.
+
+This project uses Nav2's planning and control components to perform these tasks.
+
+### 4. MPPI Controller
+
+MPPI is a sampling-based model predictive control method.
+
+It generates multiple candidate control sequences, predicts their corresponding future trajectories, and evaluates them using a cost function. The resulting costs are used to determine an appropriate control input.
+
+In Nav2, the MPPI Controller is used for local trajectory generation and robot motion control.
+
+Its behavior can be adjusted through different critics, which evaluate factors such as path alignment, obstacle proximity, and forward movement preference.
+
+### 5. Behavior Tree (BT)
+
+A Behavior Tree is a hierarchical control structure used to organize and manage complex robot behaviors.
+
+It consists of different types of nodes, including:
+
+- **Sequence:** Executes child nodes in order until one fails.
+- **Fallback:** Tries alternative child nodes until one succeeds.
+- **Recovery:** Executes recovery behaviors when navigation fails.
+
+Nav2 uses Behavior Trees to coordinate navigation tasks, including path planning, path following, and recovery actions.
+
+In this project, the default navigation Behavior Tree was modified to improve the robot's ability to handle navigation failures.
+
+
+
+# Project1: Simple LIDAR Obstacle Detection & Autonomous Avoidance
+https://github.com/user-attachments/assets/f7a4cccc-fa78-4b49-8c11-5ba997d83475
+
+## Dependencies
+- Arduino IDE
+- ESP32 Arduino Core
+- ESP32 Board Support Package
+
+## Description
+
+ESP32, 360° LIDAR sensor, and 4 DC motors are used to implement basic obstacle detection and avoidance.
+
+The robot moves forward by default. When an obstacle is detected within 10 cm in front of the robot, it stops and checks the left and right sides. If either side is clear, the robot moves in that direction. If both sides are blocked, the robot moves backward before resuming forward movement.
+
+### Motor Configuration
+
+The motors are controlled through 8 GPIO pins using a motor driver.
+
+* **Front Right Motor (FR):** `[26, 25]` → `[forward, backward]`
+* **Front Left Motor (FL):** `[19, 27]` → `[forward, backward]`
+* **Rear Right Motor (RR):** `[23, 12]` → `[forward, backward]`
+* **Rear Left Motor (RL):** `[0, 15]` → `[forward, backward]`
+
+### LIDAR Configuration
+
+* **LIDAR RX Pin:** GPIO 16
+* **Serial Communication:** UART (`Serial2`)
+* **Measurement Range:** 360°
+* **Obstacle Detection Limit:** `100 mm` (10 cm)
+
+The LIDAR data is received angles from 0° to 359°.
+
+### Obstacle Avoidance Logic
+
+The robot uses the following states to determine its movement.
+
+* **GO_FRONT:** Move forward until an obstacle is detected in front.
+* **STOP:** Stop the motors and check whether the left or right side is clear.
+* **GO_RIGHT:** Move right if the right side is clear.
+* **GO_LEFT:** Move left if the right side is blocked and the left side is clear.
+* **GO_BACK:** Move backward if both sides are blocked.
+
+The robot returns to forward movement after completing a turn or moving backward.
+
+---
+
+## How to Execute
+
+### Hardware Requirements
+
+* ESP32 Development Board
+* LIDAR Sensor
+* 4 DC Motors
+
+### Steps (Arduino IDE)
+
+1. Connect the 4 DC motors to the motor driver according to the pin configuration in the code.
+2. Connect the LIDAR sensor's signal output to GPIO 16 (RX).
+3. Connect the LIDAR power and ground according to its specifications.
+4. Open the code in **Arduino IDE**.
+5. Select the appropriate ESP32 board port.
+6. Compile and upload the code (`→`) to the board.
+
+### Operation
+
+1. The robot moves forward by default.
+2. When an obstacle is detected within 10 cm in front, the robot stops.
+3. It checks the left and right sides for obstacles.
+4. If the right side is clear, it moves right.
+5. If the right side is blocked but the left side is clear, it moves left.
+6. If both sides are blocked, it moves backward for 1 second.
+7. After the avoidance movement, the robot resumes forward movement.
+
+<img width="685" height="517" alt="스크린샷 2026-11-29 110830" src="https://github.com/user-attachments/assets/0419c8ec-6ca1-46e1-855b-16cff91cb1f0" />
+
+---
+
+## Serial Monitor
+
+Set the Serial Monitor baud rate to `115200`.
+
+If you can use Serial Monitor, it displays obstacle detection and movement state messages, such as:
+
+* `장애물 감지: 정지`
+* `오른쪽 장애물 없음 우회전`
+* `왼쪽 장애물 없음 좌회전`
+* `좌우 장애물 있음 후진`
+* `우회전 중`
+* `좌회전 중`
+* `다시 전진`
+
+# Project 2
+
+## Depencencies
+- ROS 2
+- Nav2
+- Nav2 Behavior Tree
+- Nav2 MPPI Controller
+- Gazebo
+- TurtleBot3 Packages
+- RViz2
+- colcon
+- 6_gazebo
+- 10_costmap
+- 11_bt
+- narrow_world.yaml
+
+## Folder Contents
+```text
+.
+├── config
+│   └── nav2_params.yaml
+├── edit
+│   └── nav_to.xml
+├── images
+│   ├── bt_entire.png
+│   ├── bt_part1.png
+│   └── bt_part2.png
+└── original
+    ├── nav2_tree_nodes.xml
+    ├── navigate_through_poses_w_replanning_and_recovery.xml
+    └── navigate_to_pose_w_replanning_and_recovery.xml
+
+```   
+
+## Description
+This project use launch file `my_nav_world.launch.py` from package `11_bt` and `nav2_params.yaml` from package `10_costmap`.
+
+### my_nav_world.launch.py
+A launch file that opens a map of `6_gazebo` and executes `spawn_my_burger_edit.launch.py`  
+As a result, `narrow_world.world`, the **Gazebo simulation environment**, and the **TurtleBot3 Burger** are prepared.
+
+### nav2_params.yaml
+A central configuration file that determines the behavior of the entire ROS 2 Navigation2 stack.   
+The modifications made in this project are as follows:  
+
+#### Global Costmap
+- **robot_radius:** 0.22 -> 0.20  
+When creating a global costmap, set it conservatively and significantly to find a safe path.  
+
+- **inflation_radius:** 0.7 -> 0.5  
+Reduced the values ​​to prevent overly conservative, "safe-path-only" behavior that avoids getting anywhere near walls.               
+
 <br>
 
-## 제출물:
-```text
-FinalProject/
-│
-├── docs/
-│   ├── images/
-│   ├── videos/
-│   └── *.pdf
-│
-├── robot_navigation
-│   ├── colcon_ws/
-│   ├── firmware/
-│   └── scripts/
-│
-└── README.md
-```
+#### Local Costmap
+- **robot_radius:** 0.22 -> 0.155  
+Enables it to determine that gaps narrower than the global cost map are drivable. It is expected to respond flexibly to sudden obstacle situations.  
 
-### 1. 최종 ROS2 패키지 (별도 패키지로 사용되는 모든 폴더/파일들을 종합적으로 취합)             ()
-```text
-colcon_ws/
-└── src/
-    └── final_project/
-        │
-        ├── config/
-        │   └── nav2_params.yaml
-        │
-        ├── final_project/
-        │   ├── __init__.py
-        │   └── odom_dynamic_tf.py
-        │
-        ├── launch/
-        │   ├── full_navigation.launch.py
-        │   ├── nav_bringup_final.launch.py
-        │   └── pcb_robot_state_publisher.launch.py
-        │
-        ├── resource/
-        │   └── final_project            v
-        │
-        ├── test/
-        │   └── ...                        v
-        │
-        ├── urdf/
-        │   └── pcb_robot.urdf              v
-        │
-        ├── worlds/
-        │   ├── custom_world.world            v
-        │   └── narrow_world.world           v
-        │ 
-        ├── package.xml                         v
-        ├── setup.cfg
-        └── setup.py
-```
-- *`full_navigation.launch.py` 런치 파일을 사용하여 단일 명령어로 자율주행에 필요한 모든 준비 작업이 완료되어야 한다.*
-- *`full_navigation.launch.py` 런치 파일은 pcb_robot_state_publisher, nav_bringup, rviz2 -d PATH/TO/CONFIG.rviz, odom_dynamic_tf 등 전부 실행한다.*
-- *모든 명령어는 `get_package_share_directory()`와 같은 방식으로 본인 장비 외에도 재현이 가능해야 한다.*
-- *단, `.rviz` 파일, `nav_to.xml` 파일, `map.yaml` 파일은 `git clone` 이후 `cp` 명령어로 본인이 코드 내에서 지정한 위치에 이동될 수 있도록 실행 방법을 자세히 명시한다.*
-- *`worlds/` 폴더는 `setup.py`에 포함시키지 않는다 (오직 본인 보관용으로 업로드).*
 <br>
 
-### 2. MCU 소스 코드                                ()
-```text
-firmware/
-└── esp32/
-    │
-    ├── main/
-    │   ├── CMakeLists.txt
-    │   ├── esp32_serial_transport.c
-    │   ├── esp32_serial_transport.h
-    │   ├── idf_component.yml
-    │   ├── Kconfig.projbuild
-    │   └── main.cpp
-    │
-    ├── CMakeLists.txt
-    ├── dependencies.lock
-    └── sdkconfig
-    
+#### MPPI parameters
+- **PathAlignCritic:** 14 -> 10
+Rather than being overly fixated on a global path, remain flexible in choosing alternative routes.  
+
+- **CostCritic**: 3.81 -> 3.0
+Keeps a close enough distance to walls or obstacles to allow for entry into some narrow gaps.  
+
+- **PreferForwardCritic:** 5.0 -> 6.0
+To further minimize reversing and instead favor forward movement and on-the-spot rotation.
+
+
+## Behavior Tree
+
+<img width="1489" height="946" alt="bt_part1" src="https://github.com/user-attachments/assets/6476da56-36eb-4f82-9007-2477a75e22fc" />
+
+<img width="1489" height="946" alt="bt_part2" src="https://github.com/user-attachments/assets/ca57e67c-d5ec-41d6-a21e-85eea1ff3271" />
+
+<img width="1348" height="453" alt="bt_entire" src="https://github.com/user-attachments/assets/fac18be5-8dbc-4910-92ee-7bf430a8a709" />
+
+## Nav2 Behavior Tree (`nav_to.xml`)
+### 1. Nominal Navigation & Replanning (`NavigateWithReplanning`)
+
+Executed via a `PipelineSequence` that continuously ticks upstream nodes while tracking the active path:
+
+* **Plugin Selection:** `ControllerSelector` and `PlannerSelector` dynamically select plugins from topics, defaulting to `FollowPath` and `GridBased` when no external selection message is received.
+* **Path Planning (`1.0 Hz`):** Throttled by a `RateController`, `ComputePathToPose` generates a `{raw_path}` to `{goal}`. If planning fails and `WouldAPlannerRecoveryHelp` returns true, the global costmap is cleared (`global_costmap/clear_entirely_global_costmap`) and planning is retried once.
+* **Path Smoothing with Fallback:** `SmoothOrUseRawPath` attempts to refine `{raw_path}` using `simple_smoother` with collision checking enabled (`check_for_collisions="true"`). If smoothing fails, it falls back to assigning `{raw_path}` directly to `{path}`.
+* **Path Execution:** `FollowPath` drives the robot along `{path}`. If execution fails and `WouldAControllerRecoveryHelp` is satisfied, the local costmap is cleared (`local_costmap/clear_entirely_local_costmap`) and tracking is retried once.
+
+### 2. Recovery Pipeline (`RecoveryActions`)
+
+When `NavigateWithReplanning` fails, control transfers to the recovery branch, which aborts immediately if a new goal arrives (`GoalUpdated`):
+
+1. **Error Validation:** Confirms that either `WouldAControllerRecoveryHelp` or `WouldAPlannerRecoveryHelp` matches the active error code.
+2. **Sequential Recovery (`RoundRobin`):** Steps through one recovery behavior per retry cycle:
+* **Spin:** Rotates in place by `1.57 rad` (~90°).
+* **Wait:** Pauses execution for `5.0 s` to allow dynamic obstacles to clear.
+* **BackUp:** Reverses `0.30 m` at `0.15 m/s`.
+* **ClearingActions:** Clears the global or local costmap depending on whether the failure originated from the planner or controller.
+
+
+
+
+
+## How to Execute
+```bash
+colcon build
 ```
 
-### 3. 스크립트 파일                                 (V)
-```text
-scripts/
-├── arduino-ide
-├── groot2
-└── idfsh
+```bash
+# Terminal 1
+ros2 launch 11_bt my_nav_world.launch.py
+
+# Terminal 2
+rviz2
+
+# Terminal 3
+ros2 launch 10_costmap nav_bringup_costmap.launch.py map:=$HOME/robot_navigation/colcon_ws/map/narrow_world.yaml use_sim_time:=true autostart:=true
 ```
 
-### 4. BT 파일                                     (V)
-```text
-colcon_ws/
-└── behavior_trees/
-    └── nav_to.xml
-```
+## Result
 
-### 5. 지도 파일                                     (V)
-```text
-colcon_ws/
-└── map/
-    ├── custom_map.pgm
-    ├── custom_map.yaml
-    ├── final_map.pgm
-    ├── final_map.yaml
-    ├── narrow_map.pgm
-    └── narrow_map.yaml
-```
+<video src="../FinalProject/docs/vidios/발표3.mp4" controls width="640"></video>
 
-### 6. RViz 설정 파일                                  ()
-```text
-colcon_ws/
-└── rviz/
-    └── final_config.rviz
-```
+Note: In conclusion, it was unsuccessful.  
+Even though the robot radius in the global and local costmaps was reduced, it remains too large; as a result, while the system plans paths relatively well in open, spacious areas, it almost always fails in narrow spaces.  
+  
+Further experiments involving a greater reduction of these radii are required.  
+  
+Can't see video ->  
+You can find same video in `/FinalProject/docs/vidios/발표3.mp4`
 
-### 7. 발표 자료                                       ()
-- *.pdf
-<br>
 
-### 8. 시연 영상 (5개 + 필요하면 추가)                    ()
-- *.mp4
-<br>
-
-### 9. 이미지                                         (V)
-- 프로젝트 1 알고리즘
-- 프로젝트 2 BT
-- 기타
-<br>
-
-### 10. README.md                                    ()
-- 실행 방법 
-- 필수 의존성
-- 이론적 배경
-- 알고리즘 이미지 및 설명 & 시연 영상 (프로젝트 1)
-- BT 이미지 및 설명 & 시연 영상 (프로젝트 2)
-- 최종 프로젝트 개요
-- 최종 프로젝트 소스 코드 및 기타 파일 세부 설명
-- 최종 프로젝트 결과 설명
-- 최종 프로젝트 시연 영상
-- 기타 참고 사항
+# 프로젝트 3 (UDP 통신과 ROS2를 이용한 자율주행)
+프로젝트 3까지 도달하지 못하였다
